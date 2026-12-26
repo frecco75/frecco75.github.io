@@ -103,7 +103,8 @@ li{margin-bottom:6px}
 .item .head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;align-items:baseline}
 .date{font-family:"JetBrains Mono",monospace;font-size:14px;color:var(--muted);white-space:nowrap}
 .org{color:var(--accent);font-weight:600}
-a.org{text-underline-offset:3px;text-decoration-thickness:1px}
+a.org{text-decoration:none;text-underline-offset:3px;text-decoration-thickness:1px}
+a.org:hover,a.org:focus-visible{text-decoration:underline}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0;padding:0;list-style:none}
 .tags li{font-family:"JetBrains Mono",monospace;font-size:13px;background:var(--chip);padding:2px 8px;border-radius:3px;margin:0}
 details{margin-top:8px}
