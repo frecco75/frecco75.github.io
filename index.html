@@ -133,8 +133,8 @@ footer a{color:var(--accent-soft)}
       <nav data-i18n-attr="aria-label:nav.label" aria-label="Navigation principale">
         <a href="#apropos" data-i18n="nav.about">À propos</a>
         <a href="#expertises" data-i18n="nav.skills">Expertises</a>
-        <a href="#projets" data-i18n="nav.projects">Projet</a>
         <a href="#experience" data-i18n="nav.experience">Expérience</a>
+        <a href="#projets" data-i18n="nav.projects">Projet</a>
         <a href="#formation" data-i18n="nav.education">Formation</a>
         <a href="#contact" data-i18n="nav.contact">Contact</a>
       </nav>
@@ -205,25 +205,6 @@ footer a{color:var(--accent-soft)}
         <h3 data-i18n="sk.lead.t">Leadership technique</h3>
         <p data-i18n="sk.lead">Cadrage, choix techniques, onboarding, coaching, tech talks et veille.</p>
       </div>
-    </div>
-  </div>
-</section>
-
-<section id="projets">
-  <div class="wrap">
-    <h2 data-i18n="pr.t">Projet personnel</h2>
-    <div class="item">
-      <div class="head"><h3>Zeeker</h3><span class="date" data-i18n="pr.date">en cours</span></div>
-      <p class="meta" data-i18n="pr.meta">IA appliquée à tout le cycle de développement logiciel</p>
-      <p data-i18n="pr.p1">Pour moi, l'IA ne se résume pas à un assistant qui complète du code. Avec Zeeker, ma plateforme personnelle, je conçois et j'exploite le système qui fait travailler des agents IA comme une équipe informatique complète&nbsp;: produit, architecture, développement, qualité, sécurité, exploitation.</p>
-      <ul>
-        <li data-i18n="pr.1"><strong>Des rôles spécialisés</strong>, chacun avec son contexte, ses outils et ses limites, et un coordinateur qui répartit le travail.</li>
-        <li data-i18n="pr.2"><strong>Un contexte maîtrisé</strong>&nbsp;: mémoire partagée, skills, décisions d'architecture écrites (ADR), spécifications avant le code.</li>
-        <li data-i18n="pr.3"><strong>Des garde-fous</strong>&nbsp;: tests, revue indépendante des pull requests, règles d'action, évaluations des agents.</li>
-        <li data-i18n="pr.4"><strong>Un socle d'ingénierie réutilisable</strong>&nbsp;: librairies Kotlin et Java, gestion des identités, design system, CI/CD.</li>
-      </ul>
-      <p data-i18n="pr.p2">Les agents exécutent&nbsp;; je garde l'architecture, les arbitrages et l'exigence de qualité.</p>
-      <ul class="tags"><li>Claude Code</li><li>MCP</li><li>Spec-driven development</li><li>Kotlin</li><li>Spring Boot</li><li>React</li><li>Keycloak</li></ul>
     </div>
   </div>
 </section>
@@ -302,6 +283,18 @@ footer a{color:var(--accent-soft)}
   </div>
 </section>
 
+<section id="projets">
+  <div class="wrap">
+    <h2 data-i18n="pr.t">Projet personnel</h2>
+    <div class="item">
+      <div class="head"><h3>Zeeker</h3><span class="date" data-i18n="pr.date">en cours</span></div>
+      <p class="meta" data-i18n="pr.meta">IA appliquée à tout le cycle de développement logiciel</p>
+      <p data-i18n="pr.p">Ma plateforme personnelle, où des agents IA aux rôles spécialisés travaillent comme une équipe informatique, de la spécification à l'exploitation. Contexte partagé, tests et revues les encadrent&nbsp;; je garde l'architecture et les arbitrages.</p>
+      <ul class="tags"><li>Claude Code</li><li>MCP</li><li>Kotlin</li><li>Spring Boot</li><li>React</li><li>Keycloak</li></ul>
+    </div>
+  </div>
+</section>
+
 <section id="formation">
   <div class="wrap">
     <h2 data-i18n="nav.education">Formation</h2>
@@ -364,12 +357,7 @@ footer a{color:var(--accent-soft)}
     'pr.t':'Personal project',
     'pr.date':'ongoing',
     'pr.meta':'AI applied to the whole software development lifecycle',
-    'pr.p1':"To me, AI is much more than an assistant that completes code. With Zeeker, my personal platform, I design and run the system that makes AI agents work as a full IT team: product, architecture, development, quality, security, operations.",
-    'pr.1':'<strong>Specialised roles</strong>, each with its own context, tools and limits, and a coordinator that dispatches the work.',
-    'pr.2':'<strong>Managed context</strong>: shared memory, skills, written architecture decisions (ADRs), specifications before code.',
-    'pr.3':'<strong>Guardrails</strong>: tests, independent pull request review, action policies, agent evaluations.',
-    'pr.4':'<strong>A reusable engineering foundation</strong>: Kotlin and Java libraries, identity management, design system, CI/CD.',
-    'pr.p2':'The agents execute; I keep ownership of the architecture, the trade-offs and the quality bar.',
+    'pr.p':'My personal platform, where AI agents with specialised roles work as an IT team, from specification to operations. Shared context, tests and reviews keep them in check; I own the architecture and the trade-offs.',
     'nav.education':'Education',
     'nav.contact':'Contact',
     'hero.intro':"Backend software engineer specialising in the JVM ecosystem (Kotlin, Java, Spring). For 15 years I have been designing and evolving high-traffic e-commerce platforms, and helping teams write simpler, safer, better-tested code.",
@@ -447,12 +435,7 @@ footer a{color:var(--accent-soft)}
     'pr.t':'个人项目',
     'pr.date':'进行中',
     'pr.meta':'将 AI 应用于软件开发的整个生命周期',
-    'pr.p1':'对我来说，AI 远不只是一个代码补全助手。在我的个人平台 Zeeker 中，我设计并运营一套系统，让 AI 智能体像一个完整的 IT 团队那样协作：产品、架构、开发、质量、安全和运维。',
-    'pr.1':'<strong>专业化角色</strong>：每个角色拥有各自的上下文、工具和权限边界，由一个协调者分派工作。',
-    'pr.2':'<strong>可控的上下文</strong>：共享记忆、技能（skills）、书面的架构决策记录（ADR）、先写规范再写代码。',
-    'pr.3':'<strong>护栏机制</strong>：测试、独立的 pull request 评审、行为准则、对智能体的评测。',
-    'pr.4':'<strong>可复用的工程底座</strong>：Kotlin 与 Java 类库、身份管理、设计系统、CI/CD。',
-    'pr.p2':'智能体负责执行，架构、取舍和质量标准由我把关。',
+    'pr.p':'我的个人平台：分工明确的 AI 智能体像一个 IT 团队那样协作，覆盖从需求规范到运维的全过程。共享上下文、测试与评审构成护栏，架构与取舍由我把关。',
     'nav.education':'教育背景',
     'nav.contact':'联系方式',
     'hero.kicker':'// 高级软件工程师 · 首席开发者 · 软件工艺教练',
