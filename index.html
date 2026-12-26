@@ -8,19 +8,20 @@
 <script>
 // Choix de la langue avant le rendu pour éviter un flash : ?lang= > choix mémorisé > langue du navigateur.
 (function(){
-  var lang;
-  try{ lang=new URLSearchParams(location.search).get('lang'); }catch(e){}
-  if(lang!=='fr'&&lang!=='en'){ try{ lang=localStorage.getItem('lang'); }catch(e){} }
-  if(lang!=='fr'&&lang!=='en'){
-    var prefs=navigator.languages||[navigator.language||'fr'];
-    lang='en';
-    for(var i=0;i<prefs.length;i++){
-      var p=String(prefs[i]).toLowerCase();
-      if(p.indexOf('fr')===0){lang='fr';break;}
-      if(p.indexOf('en')===0){lang='en';break;}
-    }
+  // Ramène « zh-TW », « en-US »… à l'une des langues du site, sinon null.
+  function pick(v){
+    var m=/^(fr|en|zh)\b/i.exec(v||'');
+    return m?m[1].toLowerCase():null;
   }
-  document.documentElement.lang=lang;
+  var lang=null;
+  try{ lang=pick(new URLSearchParams(location.search).get('lang')); }catch(e){}
+  if(!lang){ try{ lang=pick(localStorage.getItem('lang')); }catch(e){} }
+  if(!lang){
+    var prefs=navigator.languages||[navigator.language||'fr'];
+    for(var i=0;i<prefs.length&&!lang;i++) lang=pick(prefs[i]);
+  }
+  lang=lang||'en';
+  document.documentElement.lang=lang==='zh'?'zh-CN':lang;
 })();
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -117,6 +118,11 @@ footer{background:var(--ink-deep);color:#D5DBE7;padding:48px 0;font-size:17px}
 footer h2{color:#fff}
 footer a{color:var(--accent-soft)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+:lang(zh) body,:lang(zh) h1,:lang(zh) h2,:lang(zh) h3{font-family:"IBM Plex Sans","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Noto Sans SC",sans-serif}
+:lang(zh) .figures strong{font-family:"Space Grotesk","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+:lang(zh) .kicker,:lang(zh) .badge,:lang(zh) .date{font-family:"JetBrains Mono","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",monospace}
+.lang-switch button:lang(zh){font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
 </style>
 </head>
 <body>
@@ -134,11 +140,12 @@ footer a{color:var(--accent-soft)}
       <div class="lang-switch" role="group" data-i18n-attr="aria-label:lang.label" aria-label="Langue">
         <button type="button" data-lang="fr" lang="fr" aria-pressed="true">FR</button>
         <button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang="zh" lang="zh-CN" aria-pressed="false">中文</button>
       </div>
     </div>
     <div class="hero-meta">
-      <p class="kicker">// Senior Software Engineer · Lead Developer · Coach Craft</p>
-      <span class="badge">Freelance · Paris / remote</span>
+      <p class="kicker" data-i18n="hero.kicker">// Senior Software Engineer · Lead Developer · Coach Craft</p>
+      <span class="badge" data-i18n="hero.badge">Freelance · Paris / remote</span>
     </div>
     <h1><span class="honorific">EUR ING</span>Fabien Recco</h1>
     <div class="rule"></div>
@@ -170,15 +177,15 @@ footer a{color:var(--accent-soft)}
     <h2 data-i18n="nav.skills">Expertises</h2>
     <div class="skills">
       <div class="skill">
-        <h3>Backend JVM</h3>
+        <h3 data-i18n="sk.jvm.t">Backend JVM</h3>
         <p data-i18n="sk.jvm">Kotlin, Java 25, Spring Boot, Spring Batch et Integration, Hibernate, Arrow, Vavr.</p>
       </div>
       <div class="skill">
-        <h3>Architecture</h3>
+        <h3 data-i18n="sk.archi.t">Architecture</h3>
         <p data-i18n="sk.archi">Microservices, event-driven, hexagonale, contract first et schema first, socles modulaires en monorepo.</p>
       </div>
       <div class="skill">
-        <h3>Software craftsmanship</h3>
+        <h3 data-i18n="sk.craft.t">Software craftsmanship</h3>
         <p data-i18n="sk.craft">Clean code, refactoring, pyramide de tests, TDD/BDD, mutation testing, Railway Oriented Programming, null safety.</p>
       </div>
       <div class="skill">
@@ -187,7 +194,7 @@ footer a{color:var(--accent-soft)}
       </div>
       <div class="skill">
         <h3 data-i18n="sk.cloud.t">Cloud et données</h3>
-        <p>GCP, Kubernetes, Docker, Kafka, Pub/Sub, PostgreSQL, Redis, OpenTelemetry.</p>
+        <p data-i18n="sk.cloud">GCP, Kubernetes, Docker, Kafka, Pub/Sub, PostgreSQL, Redis, OpenTelemetry.</p>
       </div>
       <div class="skill">
         <h3 data-i18n="sk.iam.t">Sécurité et identité (IAM)</h3>
@@ -214,14 +221,14 @@ footer a{color:var(--accent-soft)}
 
     <div class="item">
       <div class="head"><h3>Coach Craft</h3><span class="date" data-i18n="d.bnp">sept. – nov. 2025</span></div>
-      <p class="meta"><span class="org">BNP Paribas</span> · CIB Securities Services · Freelance</p>
+      <p class="meta" data-i18n="m.bnp"><span class="org">BNP Paribas</span> · CIB Securities Services · Freelance</p>
       <p data-i18n="x.bnp">Accompagnement des équipes de développement sur les pratiques craft.</p>
       <ul class="tags"><li>Java</li><li>Coaching</li><li>Test assessments</li><li>Shift-left</li></ul>
     </div>
 
     <div class="item">
       <div class="head"><h3>Lead Developer / Staff Engineer</h3><span class="date" data-i18n="d.gl2">août 2022 – juin 2025</span></div>
-      <p class="meta"><span class="org">Galeries Lafayette</span> · Freelance</p>
+      <p class="meta" data-i18n="m.gl2"><span class="org">Galeries Lafayette</span> · Freelance</p>
       <ul>
         <li data-i18n="x.gl2.1">Conception d'un socle technique Kotlin/Java en monorepo (librairies, linters, plugins, générateurs de code), adopté par plus de 30 dépôts.</li>
         <li data-i18n="x.gl2.2">Migration vers Java 21, Kotlin 2 et Spring Boot 3&nbsp;; null safety avec JSpecify et NullAway.</li>
@@ -287,7 +294,7 @@ footer a{color:var(--accent-soft)}
       <p class="meta" data-i18n="e.ensiie">Informatique et mathématiques · Bac+5</p>
     </div>
     <div class="item">
-      <div class="head"><h3>Université Paris-Saclay, CUPGE (DEUG PMCP)</h3><span class="date">2006 – 2008</span></div>
+      <div class="head"><h3 data-i18n="e.ups.t">Université Paris-Saclay, CUPGE (DEUG PMCP)</h3><span class="date">2006 – 2008</span></div>
       <p class="meta" data-i18n="e.ups">Cycle universitaire préparatoire aux grandes écoles · major du concours national DEUG 2008 (Concours Communs Polytechniques)</p>
     </div>
   </div>
@@ -398,6 +405,89 @@ footer a{color:var(--accent-soft)}
     'contact.p':'A mission, a chat or a talk on craft and AI?'
   };
 
+  var ZH={
+    'meta.title':'EUR ING Fabien Recco，高级软件工程师',
+    'meta.desc':'EUR ING Fabien Recco：高级 JVM 软件工程师（Kotlin、Java、Spring）、首席开发者兼软件工艺教练，拥有 15 年高流量电商平台经验。',
+    'nav.label':'主导航',
+    'lang.label':'语言',
+    'nav.about':'关于我',
+    'nav.skills':'专业技能',
+    'nav.experience':'工作经历',
+    'nav.education':'教育背景',
+    'nav.contact':'联系方式',
+    'hero.kicker':'// 高级软件工程师 · 首席开发者 · 软件工艺教练',
+    'hero.badge':'自由职业 · 巴黎 / 远程',
+    'hero.intro':'专注于 JVM 生态（Kotlin、Java、Spring）的后端软件工程师。15 年来，我持续设计和演进高流量电商平台，帮助团队写出更简洁、更安全、测试更完善的代码。',
+    'hero.ai':'在编程智能体时代，软件工艺（software craftsmanship）比以往任何时候都更有价值：它为 AI 划定边界，确保系统在演进中不出现回归。',
+    'hero.cta':'联系我',
+    'about.p1':'我先后任职于 Rakuten、Promovacances、Intermarché、老佛爷百货（Galeries Lafayette）和 BlaBlaCar，从开发工程师成长为技术负责人，再到首席开发者。',
+    'about.p2':'2020 年起成为自由职业者，担任首席开发者、架构师或软件工艺教练。',
+    'about.p3':'AI 如今已是我工作的一部分：我每天使用 AI 编程助手，并对其产出沿用与其他代码相同的标准（测试、评审、清晰易读的架构）。',
+    'about.p4':'我的动力来自知识传承。技术分享、结对编程与群体编程、代码评审和辅导开发者，贯穿我的每一个项目。',
+    'fig.1':'<strong>15 年</strong>后端开发经验',
+    'fig.2':'<strong>30+ 代码仓库</strong>基于统一的 Kotlin/Java 技术底座',
+    'fig.3':'<strong>约 20 个微服务</strong>在 Intermarché 由我负责',
+    'fig.4':'<strong>1000 万</strong>Rakuten 每月独立访客',
+    'sk.jvm.t':'JVM 后端',
+    'sk.jvm':'Kotlin、Java 25、Spring Boot、Spring Batch 与 Spring Integration、Hibernate、Arrow、Vavr。',
+    'sk.archi.t':'软件架构',
+    'sk.archi':'微服务、事件驱动、六边形架构、契约优先与 Schema 优先、基于 monorepo 的模块化技术底座。',
+    'sk.craft.t':'软件工艺',
+    'sk.craft':'整洁代码、重构、测试金字塔、TDD/BDD、变异测试、面向铁路编程（ROP）、空安全。',
+    'sk.ai.t':'应用人工智能',
+    'sk.ai':'个人平台由 24 个 AI 智能体运营：规范驱动开发、架构决策记录（ADR）、共享记忆、技能（skills）、MCP、审计。',
+    'sk.cloud.t':'云与数据',
+    'sk.cloud':'GCP、Kubernetes、Docker、Kafka、Pub/Sub、PostgreSQL、Redis、OpenTelemetry。',
+    'sk.iam.t':'安全与身份管理（IAM）',
+    'sk.iam':'Keycloak、OAuth2 / OIDC、Spring Security。',
+    'sk.lead.t':'技术领导力',
+    'sk.lead':'需求梳理、技术选型、新人融入、辅导、技术分享与技术跟踪。',
+    'd.bbc':'2025年11月 – 至今',
+    'm.bbc':'<span class="org">BlaBlaCar</span> · 自由职业 · 远程',
+    'x.bbc':'负责拼车业务的后端开发：先在行程供给（carpool supply）团队，随后加入搜索（Search）小组，之后回到供给团队。完成向 Java 25 和 Spring Boot 4 的迁移；引入并在团队间推广 JSpecify / NullAway。',
+    'd.bnp':'2025年9月 – 11月',
+    'm.bnp':'<span class="org">BNP Paribas</span> · CIB Securities Services · 自由职业',
+    'x.bnp':'辅导开发团队落实软件工艺实践。',
+    'd.gl2':'2022年8月 – 2025年6月',
+    'm.gl2':'<span class="org">Galeries Lafayette</span> · 自由职业',
+    'x.gl2.1':'以 monorepo 形式设计 Kotlin/Java 技术底座（类库、linter、插件、代码生成器），被 30 多个代码仓库采用。',
+    'x.gl2.2':'迁移至 Java 21、Kotlin 2 和 Spring Boot 3；借助 JSpecify 与 NullAway 实现空安全。',
+    'x.gl2.3':'重构电商商品陈列系统：先后集成 Attraqt 和 Grid Dynamics，聚合库存、商品与分析数据流。',
+    'x.gl2.4':'CIAM：升级 Keycloak 版本并开发自定义 provider。',
+    'x.gl2.5':'针对启动时间（AOT、CDS、原生镜像）和可观测性（OpenTelemetry）进行概念验证（POC）。',
+    'd.armis':'2021年11月 – 2022年7月',
+    'm.armis':'<span class="org">ARMIS.TECH</span> · 自由职业 · 远程',
+    'x.armis':'对一款 SaaS 产品进行技术重构：定义全新的微服务架构与 Spring Boot / Kotlin 技术栈、基于 Keycloak 的 IAM、GraphQL（Netflix DGS）与 REST API，并重建 CI/CD 流水线。担任后端团队技术负责人，辅导初级开发者。',
+    'd.gl1':'2019年4月 – 2021年10月',
+    'm.gl1':'<span class="org">Galeries Lafayette</span> · 先经 Publicis Sapient，后以自由职业身份',
+    'x.gl1':'重建电商信息系统（超过 100 人参与的项目群）：购物车、订单、支付（符合 PSD2 / 3DS2 要求）、配送和内容微服务。我引入了 Kotlin 技术栈、后端测试金字塔（单元、变异、集成、API 测试）和微服务生成器，并组织函数式编程工作坊。',
+    'd.itm':'2017年8月 – 2019年3月',
+    'm.itm':'<span class="org">Intermarché</span> · 经 Publicis Sapient（正式员工）',
+    'x.itm':'重建 Intermarché Drive 网购自提业务（移动应用、网站、门店拣货、后台系统；超过 120 人参与的项目群）。担任服务团队技术负责人，负责部署在 GCP 上的约 20 个微服务。带领 4 名高级开发者，并负责需求梳理、代码评审、生产发布和项目交接。',
+    'd.krv':'2014年6月 – 2017年7月',
+    'm.krv':'<span class="org">Karavel – Promovacances</span> · 正式员工',
+    'x.krv':'开发集团旗下 B2C 网站（Promovacances、Fram、PartirPasCher）以及合作伙伴的白标网站（Opodo、GO Voyages、eDreams）。负责发布管理、持续集成和技术指导。',
+    'd.rkt':'2011年2月 – 2014年5月',
+    'm.rkt':'<span class="org">Rakuten France</span> · 毕业实习后转为正式员工',
+    'x.rkt':'任职于月访问量超过 1000 万的电商交易平台的买家（Buyers）功能团队：优化结账流程（A/B 测试、一键支付）、接入支付服务商与 3-D Secure、反欺诈，并启动 B2B2C 业务。',
+    'x.before.t':'2011 年以前',
+    'x.before':'<strong>Wonderbox</strong>，Web 开发实习（2010）：合作伙伴可用库存管理工具（PHP、Zend Framework）。',
+    'x.before2':'<strong>Tigersun Media Group</strong>，PHP 开发实习（2009）：重构 Centerblog 的电子工单（e-ticket）系统，开发带投票功能的问答工具和可配置的 FAQ（PHP、CodeIgniter）。',
+    'e.eur.t':'EUR ING 欧洲工程师称号',
+    'e.eur':'由 Engineers Europe（原 FEANI）授予',
+    'e.ensiie.t':'ENSIIE 工程师学位',
+    'e.ensiie':'计算机科学与数学 · 硕士层次（Bac+5）',
+    'e.ups.t':'巴黎-萨克雷大学，大学校预科（CUPGE，DEUG PMCP）',
+    'e.ups':'面向法国“大学校”（grandes écoles）的大学预科 · 2008 年全国 DEUG 竞考（Concours Communs Polytechniques）第一名',
+    'reco.t':'推荐语',
+    'reco.1':'“Fabien 很快就成为老佛爷百货电商各团队中不可或缺的跨团队技术标杆。”',
+    'reco.2':'“Fabien 在后端开发（Java、Kotlin、Spring、软件设计等）方面展现出我很少见到的专业水准。”',
+    'reco.3':'“他[……]成功提升了许多开发者的代码质量。”',
+    'reco.3.role':'软件研发工程师',
+    'contact.p':'有项目合作、想聊一聊，或邀请我做软件工艺与 AI 主题的分享？'
+  };
+
+  var DICTS={en:EN,zh:ZH};
   var nodes=document.querySelectorAll('[data-i18n]');
   var attrNodes=document.querySelectorAll('[data-i18n-attr]');
   var FR={'meta.title':document.title,'meta.desc':document.querySelector('meta[name="description"]').content};
@@ -408,18 +498,19 @@ footer a{color:var(--accent-soft)}
   });
 
   function apply(lang){
-    var dict=lang==='en'?EN:FR;
+    var dict=DICTS[lang]||FR;
+    // Une clé absente retombe sur le français, jamais sur la langue affichée juste avant.
+    function t(k){return dict[k]!=null?dict[k]:FR[k];}
     nodes.forEach(function(n){
-      var k=n.getAttribute('data-i18n');
-      if(dict[k]!=null) n.innerHTML=dict[k];
+      n.innerHTML=t(n.getAttribute('data-i18n'));
     });
     attrNodes.forEach(function(n){
       var parts=n.getAttribute('data-i18n-attr').split(':');
-      if(dict[parts[1]]!=null) n.setAttribute(parts[0],dict[parts[1]]);
+      n.setAttribute(parts[0],t(parts[1]));
     });
-    document.title=dict['meta.title'];
-    document.querySelector('meta[name="description"]').content=dict['meta.desc'];
-    document.documentElement.lang=lang;
+    document.title=t('meta.title');
+    document.querySelector('meta[name="description"]').content=t('meta.desc');
+    document.documentElement.lang=lang==='zh'?'zh-CN':lang;
     document.querySelectorAll('.lang-switch button').forEach(function(b){
       b.setAttribute('aria-pressed',String(b.getAttribute('data-lang')===lang));
     });
@@ -433,7 +524,7 @@ footer a{color:var(--accent-soft)}
     });
   });
 
-  apply(document.documentElement.lang==='en'?'en':'fr');
+  apply(document.documentElement.lang.slice(0,2));
 })();
 </script>
 </body>
