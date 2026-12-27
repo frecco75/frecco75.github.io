@@ -83,6 +83,14 @@
     'reco.3':'“He […] managed to raise the quality of code written by many developers.”',
     'reco.3.role':'Software engineer',
     'contact.book':'Book a 30-minute call',
+    'of.t':'What I offer',
+    'of.se.t':'Staff engineer / backend lead',
+    'of.se':'For topics that go beyond a single team: architecture decisions, migrations (Java, Spring Boot), a shared foundation across repositories, support for tech leads. I frame the work, then write the code with the teams.',
+    'of.craft.t':'Craft coaching',
+    'of.craft':'To raise quality and ship without regressions: test strategy, refactoring, code reviews, pair and mob programming, assessment of current practices.',
+    'of.ai.t':'Setting up an AI harness',
+    'of.ai':'To move from coding assistants to agents with a clear frame: context and shared memory, skills, guardrails, evaluations and developer training.',
+    'of.mode':'Freelance · Paris or remote.',
     'contact.p':'A mission, a chat or a talk on craft and AI?'
   };
 
@@ -179,6 +187,14 @@
     'reco.3':'“他[……]成功提升了许多开发者的代码质量。”',
     'reco.3.role':'软件研发工程师',
     'contact.book':'预约 30 分钟通话',
+    'of.t':'服务内容',
+    'of.se.t':'Staff Engineer / 后端技术负责人',
+    'of.se':'适用于跨团队的问题：架构选型、技术迁移（Java、Spring Boot）、多仓库共享底座、辅导技术负责人。我先梳理方案，再与团队一起写代码。',
+    'of.craft.t':'软件工艺辅导',
+    'of.craft':'提升质量、避免回归地交付：测试策略、重构、代码评审、结对编程与群体编程、现有实践评估。',
+    'of.ai.t':'搭建 AI harness',
+    'of.ai':'从编程助手迈向受控的智能体：上下文与共享记忆、技能（skills）、护栏机制、评测以及开发者培训。',
+    'of.mode':'自由职业 · 巴黎或远程。',
     'contact.p':'有项目合作、想聊一聊，或邀请我做软件工艺与 AI 主题的分享？'
   };
 
