@@ -1,7 +1,7 @@
 (function(){
   var EN={
-    'meta.title':'EUR ING Fabien Recco, Senior Software Engineer',
-    'meta.desc':"EUR ING Fabien Recco: senior JVM software engineer (Kotlin, Java, Spring), lead developer and craft coach. 15 years of experience on high-traffic e-commerce platforms.",
+    'meta.title':'Fabien Recco · Freelance Staff Engineer & Java/Kotlin Architect',
+    'meta.desc':'Freelance staff engineer and Java/Kotlin architect with 15 years of experience. Redesign, scaling, craft coaching and AI agent integration. Remote.',
     'skip':'Skip to content',
     'nav.label':'Main navigation',
     'lang.label':'Language',
@@ -98,8 +98,8 @@
   };
 
   var ZH={
-    'meta.title':'EUR ING Fabien Recco，高级软件工程师',
-    'meta.desc':'EUR ING Fabien Recco：高级 JVM 软件工程师（Kotlin、Java、Spring）、首席开发者兼软件工艺教练，拥有 15 年高流量电商平台经验。',
+    'meta.title':'Fabien Recco · 自由职业 Staff Engineer / Java·Kotlin 架构师',
+    'meta.desc':'自由职业 Staff Engineer 与 Java/Kotlin 架构师，15 年经验。系统重构与扩展、软件工艺辅导、AI 智能体集成。',
     'skip':'跳至正文',
     'nav.label':'主导航',
     'lang.label':'语言',
@@ -212,6 +212,14 @@
     FR[parts[1]]=n.getAttribute(parts[0]);
   });
 
+  // Chaque adresse ?lang= est sa propre version de référence, comme l'annoncent les liens hreflang.
+  function canonical(){
+    var l=document.querySelector('link[rel="canonical"]');
+    if(!l){l=document.createElement('link');l.rel='canonical';document.head.appendChild(l);}
+    var v=new URLSearchParams(location.search).get('lang');
+    l.href='https://frecco75.github.io/'+(/^(fr|en|zh)$/.test(v)?'?lang='+v:'');
+  }
+
   function apply(lang){
     var dict=DICTS[lang]||FR;
     // Une clé absente retombe sur le français, jamais sur la langue affichée juste avant.
@@ -226,6 +234,7 @@
     document.title=t('meta.title');
     document.querySelector('meta[name="description"]').content=t('meta.desc');
     document.documentElement.lang=lang==='zh'?'zh-CN':lang;
+    canonical();
     document.querySelectorAll('.lang-switch button').forEach(function(b){
       b.setAttribute('aria-pressed',String(b.getAttribute('data-lang')===lang));
     });
@@ -241,6 +250,7 @@
         var url=new URL(location.href);
         url.searchParams.set('lang',lang);
         history.replaceState(null,'',url);
+        canonical();
       }catch(e){}
     });
   });
