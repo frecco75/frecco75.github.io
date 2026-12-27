@@ -1,5 +1,6 @@
 (function(){
   var EN={
+    'e.bnp.t':'Craft Coach',
     'meta.title':'Fabien Recco · Freelance Staff Engineer & Java/Kotlin Architect',
     'meta.desc':'Freelance staff engineer and Java/Kotlin architect with 15 years of experience. Redesign, scaling, craft coaching and AI agent integration. Remote.',
     'skip':'Skip to content',
@@ -19,7 +20,7 @@
     'nav.contact':'Contact',
     'hero.intro':"Backend software engineer specialising in the JVM ecosystem (Kotlin, Java, Spring). For 15 years I have been designing and evolving high-traffic e-commerce platforms, and helping teams write simpler, safer, better-tested code.",
     'hero.ai':"In the age of coding agents, software craftsmanship matters more than ever: it is what keeps AI in check and changes free of regressions.",
-    'hero.kicker':'// Staff Engineer · Architect · Lead Developer · Coach Craft',
+    'hero.kicker':'// Staff Engineer · Architect · Lead Developer · Craft Coach',
     'hero.cta':'Get in touch',
     'about.p1':"From Rakuten, Promovacances and Intermarché to Galeries Lafayette and BlaBlaCar, I grew from developer to tech lead, then lead developer.",
     'about.p2':"Freelance since 2020, I work as a lead developer, architect or craft coach.",
@@ -98,6 +99,7 @@
   };
 
   var ZH={
+    'e.bnp.t':'Craft Coach',
     'meta.title':'Fabien Recco · 自由职业 Staff Engineer / Java·Kotlin 架构师',
     'meta.desc':'自由职业 Staff Engineer 与 Java/Kotlin 架构师，15 年经验。系统重构与扩展、软件工艺辅导、AI 智能体集成。',
     'skip':'跳至正文',
