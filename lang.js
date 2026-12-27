@@ -9,7 +9,7 @@
   try{ lang=pick(new URLSearchParams(location.search).get('lang')); }catch(e){}
   if(!lang){ try{ lang=pick(localStorage.getItem('lang')); }catch(e){} }
   if(!lang){
-    var prefs=navigator.languages||[navigator.language||'fr'];
+    var prefs=navigator.languages||[navigator.language||'en'];
     for(var i=0;i<prefs.length&&!lang;i++) lang=pick(prefs[i]);
   }
   lang=lang||'en';
