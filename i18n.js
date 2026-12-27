@@ -2,6 +2,7 @@
   var EN={
     'meta.title':'EUR ING Fabien Recco, Senior Software Engineer',
     'meta.desc':"EUR ING Fabien Recco: senior JVM software engineer (Kotlin, Java, Spring), lead developer and craft coach. 15 years of experience on high-traffic e-commerce platforms.",
+    'skip':'Skip to content',
     'nav.label':'Main navigation',
     'lang.label':'Language',
     'nav.about':'About',
@@ -84,6 +85,7 @@
   var ZH={
     'meta.title':'EUR ING Fabien Recco，高级软件工程师',
     'meta.desc':'EUR ING Fabien Recco：高级 JVM 软件工程师（Kotlin、Java、Spring）、首席开发者兼软件工艺教练，拥有 15 年高流量电商平台经验。',
+    'skip':'跳至正文',
     'nav.label':'主导航',
     'lang.label':'语言',
     'nav.about':'关于我',
