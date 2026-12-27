@@ -117,3 +117,6 @@ footer a{color:var(--accent-soft)}
 @media print{footer a::after{content:" (" attr(href) ")"}}
 
 .hero p.kicker{font-size:15px;color:var(--accent-soft);max-width:none}
+
+.cta.book{margin:0;color:#fff}
+@media print{.cta.book{display:inline-block;padding:0;background:none;color:#111}}
