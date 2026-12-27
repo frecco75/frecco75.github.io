@@ -82,6 +82,7 @@
     'reco.2':'“Fabien showed a level of expertise in backend development (Java, Kotlin, Spring, design…) that I had rarely seen.”',
     'reco.3':'“He […] managed to raise the quality of code written by many developers.”',
     'reco.3.role':'Software engineer',
+    'contact.book':'Book a 30-minute call',
     'contact.p':'A mission, a chat or a talk on craft and AI?'
   };
 
@@ -177,6 +178,7 @@
     'reco.2':'“Fabien 在后端开发（Java、Kotlin、Spring、软件设计等）方面展现出我很少见到的专业水准。”',
     'reco.3':'“他[……]成功提升了许多开发者的代码质量。”',
     'reco.3.role':'软件研发工程师',
+    'contact.book':'预约 30 分钟通话',
     'contact.p':'有项目合作、想聊一聊，或邀请我做软件工艺与 AI 主题的分享？'
   };
 
