@@ -206,6 +206,12 @@
       var lang=b.getAttribute('data-lang');
       try{localStorage.setItem('lang',lang);}catch(e){}
       apply(lang);
+      // L'adresse suit la langue affichée : un lien copié ou un rechargement la conserve.
+      try{
+        var url=new URL(location.href);
+        url.searchParams.set('lang',lang);
+        history.replaceState(null,'',url);
+      }catch(e){}
     });
   });
 
