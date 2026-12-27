@@ -89,7 +89,7 @@
     'of.lead.t':'Lead / senior developer',
     'of.lead':'Java and Kotlin backend development within your teams, code reviews and developer mentoring.',
     'of.craft.t':'Craft coaching',
-    'of.craft':'Testing, refactoring, code reviews and pair programming.',
+    'of.craft':'Testing, refactoring, code reviews, pair programming, tech talks and training.',
     'of.ai.t':'AI built into your company',
     'of.ai':'AI agents with a clear frame, from development to your IT systems, connected to your tools, with guardrails and team training.',
     'contact.p':'A mission, a chat or a talk on craft and AI?'
@@ -194,7 +194,7 @@
     'of.lead.t':'Lead / 高级开发支持',
     'of.lead':'加入您的团队进行 Java 与 Kotlin 后端开发、代码评审和开发者辅导。',
     'of.craft.t':'软件工艺辅导',
-    'of.craft':'测试、重构、代码评审与结对编程。',
+    'of.craft':'测试、重构、代码评审、结对编程、技术分享与培训。',
     'of.ai.t':'AI 融入企业',
     'of.ai':'受控的 AI 智能体，从软件开发延伸到企业信息系统，接入您的工具，配备护栏机制与团队培训。',
     'contact.p':'有项目合作、想聊一聊，或邀请我做软件工艺与 AI 主题的分享？'
