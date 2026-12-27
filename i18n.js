@@ -84,9 +84,12 @@
     'reco.3.role':'Software engineer',
     'contact.book':'Book a 30-minute call',
     'of.t':'What I offer',
-    'of.se':'<strong>Staff engineer</strong>: architecture, migrations and shared foundations, coding alongside the teams.',
-    'of.craft':'<strong>Craft coaching</strong>: testing, refactoring, code reviews and pair programming.',
-    'of.ai':'<strong>AI built into your company</strong>: AI agents with a clear frame, from development to your IT systems, connected to your tools, with guardrails and team training.',
+    'of.se.t':'Staff engineer',
+    'of.se':'Architecture, migrations and shared foundations, coding alongside the teams.',
+    'of.craft.t':'Craft coaching',
+    'of.craft':'Testing, refactoring, code reviews and pair programming.',
+    'of.ai.t':'AI built into your company',
+    'of.ai':'AI agents with a clear frame, from development to your IT systems, connected to your tools, with guardrails and team training.',
     'contact.p':'A mission, a chat or a talk on craft and AI?'
   };
 
@@ -184,9 +187,12 @@
     'reco.3.role':'软件研发工程师',
     'contact.book':'预约 30 分钟通话',
     'of.t':'服务内容',
-    'of.se':'<strong>Staff Engineer</strong>：架构、技术迁移与共享底座，并与团队一起写代码。',
-    'of.craft':'<strong>软件工艺辅导</strong>：测试、重构、代码评审与结对编程。',
-    'of.ai':'<strong>AI 融入企业</strong>：受控的 AI 智能体，从软件开发延伸到企业信息系统，接入您的工具，配备护栏机制与团队培训。',
+    'of.se.t':'Staff Engineer',
+    'of.se':'架构、技术迁移与共享底座，并与团队一起写代码。',
+    'of.craft.t':'软件工艺辅导',
+    'of.craft':'测试、重构、代码评审与结对编程。',
+    'of.ai.t':'AI 融入企业',
+    'of.ai':'受控的 AI 智能体，从软件开发延伸到企业信息系统，接入您的工具，配备护栏机制与团队培训。',
     'contact.p':'有项目合作、想聊一聊，或邀请我做软件工艺与 AI 主题的分享？'
   };
 
