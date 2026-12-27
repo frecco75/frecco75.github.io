@@ -115,3 +115,5 @@ footer a{color:var(--accent-soft)}
 
 #main:focus{outline:none}
 @media print{footer a::after{content:" (" attr(href) ")"}}
+
+.hero p.kicker{font-size:15px;color:var(--accent-soft);max-width:none}
