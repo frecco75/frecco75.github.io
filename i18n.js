@@ -1,0 +1,213 @@
+(function(){
+  var EN={
+    'meta.title':'EUR ING Fabien Recco, Senior Software Engineer',
+    'meta.desc':"EUR ING Fabien Recco: senior JVM software engineer (Kotlin, Java, Spring), lead developer and craft coach. 15 years of experience on high-traffic e-commerce platforms.",
+    'nav.label':'Main navigation',
+    'lang.label':'Language',
+    'nav.about':'About',
+    'nav.skills':'Expertise',
+    'nav.experience':'Experience',
+    'nav.projects':'Venture',
+    'pr.t':'Entrepreneurial project',
+    'pr.date':'ongoing',
+    'pr.meta':'Harness engineering: AI applied to the whole software development lifecycle',
+    'pr.1':'Design of an AI agent harness: a coordinator agent orchestrates specialised roles (product, architecture, development, quality, security).',
+    'pr.2':'Context engineering and guardrails: shared memory, skills, ADRs, tests and independent pull request review.',
+    'pr.3':'Continuous improvement: every bug leaves a test and a rule, with evaluations replayed after each change to the harness.',
+    'nav.education':'Education',
+    'nav.contact':'Contact',
+    'hero.intro':"Backend software engineer specialising in the JVM ecosystem (Kotlin, Java, Spring). For 15 years I have been designing and evolving high-traffic e-commerce platforms, and helping teams write simpler, safer, better-tested code.",
+    'hero.ai':"In the age of coding agents, software craftsmanship matters more than ever: it is what keeps AI in check and changes free of regressions.",
+    'hero.cta':'Get in touch',
+    'about.p1':"From Rakuten, Promovacances and Intermarché to Galeries Lafayette and BlaBlaCar, I grew from developer to tech lead, then lead developer.",
+    'about.p2':"Freelance since 2020, I work as a lead developer, architect or craft coach.",
+    'about.p3':"AI is also part of my job. Beyond coding assistants, I work on harness engineering (agents, context, guardrails), with the same standards as for the rest of the code: tests, review, readable architecture.",
+    'about.p4':"What drives me is sharing knowledge. Tech talks, pair and mob programming, code reviews and mentoring developers are part of every assignment.",
+    'fig.1':'<strong>15 years</strong>of backend development',
+    'fig.2':'<strong>30+ repositories</strong>built on a shared Kotlin/Java foundation',
+    'fig.3':'<strong>~20 microservices</strong>under my responsibility at Intermarché',
+    'fig.4':'<strong>10 M</strong>unique visitors per month at Rakuten',
+    'fig.5':'<strong>40 M</strong>active members a year at BlaBlaCar',
+    'fig.6':'<strong>41 countries</strong>served by BlaBlaCar',
+    'sk.jvm':'Kotlin, Java 25, Spring Boot, Spring Batch and Integration, Hibernate, Arrow, Vavr.',
+    'sk.archi':'Microservices, event-driven, hexagonal, contract first and schema first, modular monorepo foundations.',
+    'sk.craft':'Clean code, refactoring, test pyramid, TDD/BDD, mutation testing, Railway Oriented Programming, null safety.',
+    'sk.ai.t':'Applied AI',
+    'sk.ai':'Personal platform run by around 30 AI agents: spec-driven development, ADRs, shared memory, skills, MCP, audits.',
+    'sk.cloud.t':'Cloud and data',
+    'sk.iam.t':'Security and identity (IAM)',
+    'sk.iam':'Keycloak, OAuth2 / OIDC, Spring Security.',
+    'sk.lead.t':'Technical leadership',
+    'sk.lead':'Scoping, technical choices, onboarding, coaching, tech talks and tech watch.',
+    'd.bbc':'Nov 2025 – present',
+    'm.bbc':'<a class="org" href="https://www.blablacar.com" target="_blank" rel="noopener">BlaBlaCar</a> · Freelance · remote',
+    'x.bbc':'Backend development for carpooling, first on ride supply (carpool supply), then in the Search squad, before returning to supply. Migrations to Java 25 and Spring Boot 4; introduced JSpecify / NullAway and rolled it out across teams.',
+    'd.bnp':'Sep – Nov 2025',
+    'x.bnp':'Coaching development teams on software craftsmanship practices.',
+    'd.gl2':'Aug 2022 – Jun 2025',
+    'x.gl2.1':'Designed a Kotlin/Java technical foundation as a monorepo (libraries, linters, plugins, code generators), adopted by more than 30 repositories.',
+    'x.gl2.2':'Migration to Java 21, Kotlin 2 and Spring Boot 3; null safety with JSpecify and NullAway.',
+    'x.gl2.3':'E-merchandising overhaul: integration of Attraqt then Grid Dynamics, aggregating stock, product and analytics data feeds.',
+    'x.gl2.4':'CIAM: Keycloak upgrade and custom provider development.',
+    'x.gl2.5':'POCs on startup time (AOT, CDS, native image) and observability (OpenTelemetry).',
+    'd.armis':'Nov 2021 – Jul 2022',
+    'm.armis':'<a class="org" href="https://armis.tech" target="_blank" rel="noopener">ARMIS.TECH</a> · Freelance · remote',
+    'x.armis':'Technical reboot of a SaaS product: defined the new microservices architecture and the Spring Boot / Kotlin stack, IAM with Keycloak, GraphQL (Netflix DGS) and REST APIs, rebuilt the CI/CD pipelines. Backend tech lead and coach for junior developers.',
+    'd.gl1':'Apr 2019 – Oct 2021',
+    'm.gl1':'<a class="org" href="https://www.galerieslafayette.com" target="_blank" rel="noopener">Galeries Lafayette</a> · via Publicis Sapient, then freelance',
+    'x.gl1':'Rebuild of the e-commerce platform (a programme of 100+ people): cart, order, payment (PSD2 / 3DS2 compliance), delivery and content microservices. I introduced the Kotlin stack, the backend test pyramid (unit, mutation, integration, API) and a microservice generator, and ran workshops on functional programming.',
+    'd.itm':'Aug 2017 – Mar 2019',
+    'm.itm':'<a class="org" href="https://www.intermarche.com" target="_blank" rel="noopener">Intermarché</a> · via Publicis Sapient (permanent)',
+    'x.itm':'Rebuild of Intermarché Drive (mobile apps, website, in-store picking, back office; a programme of 120+ people). Tech lead of the Services team and owner of ~20 microservices deployed on GCP. I managed 4 senior developers and handled scoping, code reviews, production releases and handover.',
+    'd.krv':'Jun 2014 – Jul 2017',
+    'm.krv':'<a class="org" href="https://www.karavel.com" target="_blank" rel="noopener">Karavel – Promovacances</a> · permanent',
+    'x.krv':"Developed the group's B2C websites (Promovacances, Fram, PartirPasCher) and white-label sites for partners (Opodo, GO Voyages, eDreams). In charge of release management, continuous integration and technical mentoring.",
+    'd.rkt':'Feb 2011 – May 2014',
+    'm.rkt':'<a class="org" href="https://global.rakuten.com/corp/" target="_blank" rel="noopener">Rakuten France</a> · final-year internship, then permanent',
+    'x.rkt':'Buyers feature team of a marketplace with 10M+ monthly visitors: checkout optimisation (A/B tests, one-click payment), payment provider and 3-D Secure integration, fraud reduction and launch of the B2B2C business.',
+    'x.before.t':'Before 2011',
+    'x.before':'<strong><a href="https://www.wonderbox.fr" target="_blank" rel="noopener">Wonderbox</a></strong>, web developer internship (2010): partner availability management tool (PHP, Zend Framework).',
+    'x.before2':'<strong>Tigersun Media Group</strong>, PHP developer internship (2009): rebuilt the Centerblog e-ticket system, built a Q&amp;A tool with voting and a configurable FAQ (PHP, CodeIgniter).',
+    'e.eur.t':'EUR ING title, European Engineer',
+    'e.eur':'Awarded by Engineers Europe (formerly FEANI)',
+    'e.ensiie.t':"ENSIIE, Master's degree in engineering",
+    'e.ensiie':'Computer science and mathematics',
+    'e.ups':'University preparatory programme for the French grandes écoles · ranked first in the 2008 national DEUG entrance exam (Concours Communs Polytechniques)',
+    'reco.t':'Recommendations',
+    'reco.1':'“Fabien quickly became an essential cross-team technical reference within the Galeries Lafayette e-commerce teams.”',
+    'reco.2':'“Fabien showed a level of expertise in backend development (Java, Kotlin, Spring, design…) that I had rarely seen.”',
+    'reco.3':'“He […] managed to raise the quality of code written by many developers.”',
+    'reco.3.role':'Software engineer',
+    'contact.p':'A mission, a chat or a talk on craft and AI?'
+  };
+
+  var ZH={
+    'meta.title':'EUR ING Fabien Recco，高级软件工程师',
+    'meta.desc':'EUR ING Fabien Recco：高级 JVM 软件工程师（Kotlin、Java、Spring）、首席开发者兼软件工艺教练，拥有 15 年高流量电商平台经验。',
+    'nav.label':'主导航',
+    'lang.label':'语言',
+    'nav.about':'关于我',
+    'nav.skills':'专业技能',
+    'nav.experience':'工作经历',
+    'nav.projects':'创业项目',
+    'pr.t':'创业项目',
+    'pr.date':'进行中',
+    'pr.meta':'Harness 工程：将 AI 应用于软件开发的整个生命周期',
+    'pr.1':'设计 AI 智能体 harness：由一个协调智能体编排分工明确的角色（产品、架构、开发、质量、安全）。',
+    'pr.2':'上下文工程与护栏机制：共享记忆、技能（skills）、ADR、测试与独立的 pull request 评审。',
+    'pr.3':'持续改进：每个缺陷都沉淀为一个测试和一条规则，harness 每次演进后重新运行评测。',
+    'nav.education':'教育背景',
+    'nav.contact':'联系方式',
+    'hero.kicker':'// 高级软件工程师 · 首席开发者 · 软件工艺教练',
+    'hero.badge':'自由职业 · 巴黎 / 远程',
+    'hero.intro':'专注于 JVM 生态（Kotlin、Java、Spring）的后端软件工程师。15 年来，我持续设计和演进高流量电商平台，帮助团队写出更简洁、更安全、测试更完善的代码。',
+    'hero.ai':'在编程智能体时代，软件工艺（software craftsmanship）比以往任何时候都更有价值：它为 AI 划定边界，确保系统在演进中不出现回归。',
+    'hero.cta':'联系我',
+    'about.p1':'我先后任职于 Rakuten、Promovacances、Intermarché、老佛爷百货（Galeries Lafayette）和 BlaBlaCar，从开发工程师成长为技术负责人，再到首席开发者。',
+    'about.p2':'2020 年起成为自由职业者，担任首席开发者、架构师或软件工艺教练。',
+    'about.p3':'AI 也是我工作的一部分。除了使用编程助手，我还在做 harness 工程（智能体、上下文、护栏机制），并沿用与其他代码相同的标准：测试、评审、清晰易读的架构。',
+    'about.p4':'我的动力来自知识传承。技术分享、结对编程与群体编程、代码评审和辅导开发者，贯穿我的每一个项目。',
+    'fig.1':'<strong>15 年</strong>后端开发经验',
+    'fig.2':'<strong>30+ 代码仓库</strong>基于统一的 Kotlin/Java 技术底座',
+    'fig.3':'<strong>约 20 个微服务</strong>在 Intermarché 由我负责',
+    'fig.4':'<strong>1000 万</strong>Rakuten 每月独立访客',
+    'fig.5':'<strong>4000 万</strong>BlaBlaCar 每年活跃会员',
+    'fig.6':'<strong>41 个国家</strong>BlaBlaCar 业务覆盖范围',
+    'sk.jvm.t':'JVM 后端',
+    'sk.jvm':'Kotlin、Java 25、Spring Boot、Spring Batch 与 Spring Integration、Hibernate、Arrow、Vavr。',
+    'sk.archi.t':'软件架构',
+    'sk.archi':'微服务、事件驱动、六边形架构、契约优先与 Schema 优先、基于 monorepo 的模块化技术底座。',
+    'sk.craft.t':'软件工艺',
+    'sk.craft':'整洁代码、重构、测试金字塔、TDD/BDD、变异测试、面向铁路编程（ROP）、空安全。',
+    'sk.ai.t':'应用人工智能',
+    'sk.ai':'个人平台由约 30 个 AI 智能体运营：规范驱动开发、架构决策记录（ADR）、共享记忆、技能（skills）、MCP、审计。',
+    'sk.cloud.t':'云与数据',
+    'sk.cloud':'GCP、Kubernetes、Docker、Kafka、Pub/Sub、PostgreSQL、Redis、OpenTelemetry。',
+    'sk.iam.t':'安全与身份管理（IAM）',
+    'sk.iam':'Keycloak、OAuth2 / OIDC、Spring Security。',
+    'sk.lead.t':'技术领导力',
+    'sk.lead':'需求梳理、技术选型、新人融入、辅导、技术分享与技术跟踪。',
+    'd.bbc':'2025年11月 – 至今',
+    'm.bbc':'<a class="org" href="https://www.blablacar.com" target="_blank" rel="noopener">BlaBlaCar</a> · 自由职业 · 远程',
+    'x.bbc':'负责拼车业务的后端开发：先在行程供给（carpool supply）团队，随后加入搜索（Search）小组，之后回到供给团队。完成向 Java 25 和 Spring Boot 4 的迁移；引入并在团队间推广 JSpecify / NullAway。',
+    'd.bnp':'2025年9月 – 11月',
+    'm.bnp':'<a class="org" href="https://group.bnpparibas" target="_blank" rel="noopener">BNP Paribas</a> · CIB Securities Services · 自由职业',
+    'x.bnp':'辅导开发团队落实软件工艺实践。',
+    'd.gl2':'2022年8月 – 2025年6月',
+    'm.gl2':'<a class="org" href="https://www.galerieslafayette.com" target="_blank" rel="noopener">Galeries Lafayette</a> · 自由职业',
+    'x.gl2.1':'以 monorepo 形式设计 Kotlin/Java 技术底座（类库、linter、插件、代码生成器），被 30 多个代码仓库采用。',
+    'x.gl2.2':'迁移至 Java 21、Kotlin 2 和 Spring Boot 3；借助 JSpecify 与 NullAway 实现空安全。',
+    'x.gl2.3':'重构电商商品陈列系统：先后集成 Attraqt 和 Grid Dynamics，聚合库存、商品与分析数据流。',
+    'x.gl2.4':'CIAM：升级 Keycloak 版本并开发自定义 provider。',
+    'x.gl2.5':'针对启动时间（AOT、CDS、原生镜像）和可观测性（OpenTelemetry）进行概念验证（POC）。',
+    'd.armis':'2021年11月 – 2022年7月',
+    'm.armis':'<a class="org" href="https://armis.tech" target="_blank" rel="noopener">ARMIS.TECH</a> · 自由职业 · 远程',
+    'x.armis':'对一款 SaaS 产品进行技术重构：定义全新的微服务架构与 Spring Boot / Kotlin 技术栈、基于 Keycloak 的 IAM、GraphQL（Netflix DGS）与 REST API，并重建 CI/CD 流水线。担任后端团队技术负责人，辅导初级开发者。',
+    'd.gl1':'2019年4月 – 2021年10月',
+    'm.gl1':'<a class="org" href="https://www.galerieslafayette.com" target="_blank" rel="noopener">Galeries Lafayette</a> · 先经 Publicis Sapient，后以自由职业身份',
+    'x.gl1':'重建电商信息系统（超过 100 人参与的项目群）：购物车、订单、支付（符合 PSD2 / 3DS2 要求）、配送和内容微服务。我引入了 Kotlin 技术栈、后端测试金字塔（单元、变异、集成、API 测试）和微服务生成器，并组织函数式编程工作坊。',
+    'd.itm':'2017年8月 – 2019年3月',
+    'm.itm':'<a class="org" href="https://www.intermarche.com" target="_blank" rel="noopener">Intermarché</a> · 经 Publicis Sapient（正式员工）',
+    'x.itm':'重建 Intermarché Drive 网购自提业务（移动应用、网站、门店拣货、后台系统；超过 120 人参与的项目群）。担任服务团队技术负责人，负责部署在 GCP 上的约 20 个微服务。带领 4 名高级开发者，并负责需求梳理、代码评审、生产发布和项目交接。',
+    'd.krv':'2014年6月 – 2017年7月',
+    'm.krv':'<a class="org" href="https://www.karavel.com" target="_blank" rel="noopener">Karavel – Promovacances</a> · 正式员工',
+    'x.krv':'开发集团旗下 B2C 网站（Promovacances、Fram、PartirPasCher）以及合作伙伴的白标网站（Opodo、GO Voyages、eDreams）。负责发布管理、持续集成和技术指导。',
+    'd.rkt':'2011年2月 – 2014年5月',
+    'm.rkt':'<a class="org" href="https://global.rakuten.com/corp/" target="_blank" rel="noopener">Rakuten France</a> · 毕业实习后转为正式员工',
+    'x.rkt':'任职于月访问量超过 1000 万的电商交易平台的买家（Buyers）功能团队：优化结账流程（A/B 测试、一键支付）、接入支付服务商与 3-D Secure、反欺诈，并启动 B2B2C 业务。',
+    'x.before.t':'2011 年以前',
+    'x.before':'<strong><a href="https://www.wonderbox.fr" target="_blank" rel="noopener">Wonderbox</a></strong>，Web 开发实习（2010）：合作伙伴可用库存管理工具（PHP、Zend Framework）。',
+    'x.before2':'<strong>Tigersun Media Group</strong>，PHP 开发实习（2009）：重构 Centerblog 的电子工单（e-ticket）系统，开发带投票功能的问答工具和可配置的 FAQ（PHP、CodeIgniter）。',
+    'e.eur.t':'EUR ING 欧洲工程师称号',
+    'e.eur':'由 Engineers Europe（原 FEANI）授予',
+    'e.ensiie.t':'ENSIIE 工程师学位',
+    'e.ensiie':'计算机科学与数学 · 硕士层次（Bac+5）',
+    'e.ups.t':'巴黎-萨克雷大学，大学校预科（CUPGE，DEUG PMCP）',
+    'e.ups':'面向法国“大学校”（grandes écoles）的大学预科 · 2008 年全国 DEUG 竞考（Concours Communs Polytechniques）第一名',
+    'reco.t':'推荐语',
+    'reco.1':'“Fabien 很快就成为老佛爷百货电商各团队中不可或缺的跨团队技术标杆。”',
+    'reco.2':'“Fabien 在后端开发（Java、Kotlin、Spring、软件设计等）方面展现出我很少见到的专业水准。”',
+    'reco.3':'“他[……]成功提升了许多开发者的代码质量。”',
+    'reco.3.role':'软件研发工程师',
+    'contact.p':'有项目合作、想聊一聊，或邀请我做软件工艺与 AI 主题的分享？'
+  };
+
+  var DICTS={en:EN,zh:ZH};
+  var nodes=document.querySelectorAll('[data-i18n]');
+  var attrNodes=document.querySelectorAll('[data-i18n-attr]');
+  var FR={'meta.title':document.title,'meta.desc':document.querySelector('meta[name="description"]').content};
+  nodes.forEach(function(n){FR[n.getAttribute('data-i18n')]=n.innerHTML;});
+  attrNodes.forEach(function(n){
+    var parts=n.getAttribute('data-i18n-attr').split(':');
+    FR[parts[1]]=n.getAttribute(parts[0]);
+  });
+
+  function apply(lang){
+    var dict=DICTS[lang]||FR;
+    // Une clé absente retombe sur le français, jamais sur la langue affichée juste avant.
+    function t(k){return dict[k]!=null?dict[k]:FR[k];}
+    nodes.forEach(function(n){
+      n.innerHTML=t(n.getAttribute('data-i18n'));
+    });
+    attrNodes.forEach(function(n){
+      var parts=n.getAttribute('data-i18n-attr').split(':');
+      n.setAttribute(parts[0],t(parts[1]));
+    });
+    document.title=t('meta.title');
+    document.querySelector('meta[name="description"]').content=t('meta.desc');
+    document.documentElement.lang=lang==='zh'?'zh-CN':lang;
+    document.querySelectorAll('.lang-switch button').forEach(function(b){
+      b.setAttribute('aria-pressed',String(b.getAttribute('data-lang')===lang));
+    });
+  }
+
+  document.querySelectorAll('.lang-switch button').forEach(function(b){
+    b.addEventListener('click',function(){
+      var lang=b.getAttribute('data-lang');
+      try{localStorage.setItem('lang',lang);}catch(e){}
+      apply(lang);
+    });
+  });
+
+  apply(document.documentElement.lang.slice(0,2));
+})();
