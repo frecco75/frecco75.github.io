@@ -25,7 +25,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:"IBM Plex Sans","CJK",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:18px;line-height:1.6;color:var(--text);background:var(--paper)}
-h1,h2,h3{font-family:"Space Grotesk","CJK",system-ui,sans-serif;line-height:1.15;margin:0}
+h1,h2,h3,h4{font-family:"Space Grotesk","CJK",system-ui,sans-serif;line-height:1.15;margin:0}
 a{color:var(--accent-text)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .wrap{max-width:880px;margin:0 auto;padding:0 24px}
@@ -67,11 +67,13 @@ li{margin-bottom:6px}
 .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
 .skill{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--line);border-radius:6px;padding:18px 20px;transition:border-color .2s}
 .skill:hover{border-color:var(--accent)}
-.skill h3{transition:color .2s}
-.skill:hover h3{color:var(--accent-text)}
-@media (prefers-reduced-motion:reduce){.skill,.skill h3{transition:none}}
-.skill h3{font-size:18px;margin-bottom:8px}
+.skill h3,.skill h4{transition:color .2s}
+.skill:hover h3,.skill:hover h4{color:var(--accent-text)}
+@media (prefers-reduced-motion:reduce){.skill,.skill h3,.skill h4{transition:none}}
+.skill h3,.skill h4{font-size:18px;margin:0 0 8px}
 .skill p{font-size:16px;color:var(--muted);margin:0}
+.skills.stack{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));margin:20px 0 12px}
+.skill ul{font-size:16px;color:var(--muted);margin:0}
 
 .item{padding:28px 0;border-top:1px solid var(--line)}
 .item:first-of-type{border-top:0;padding-top:0}
@@ -96,7 +98,7 @@ footer h2{color:#fff}
 footer a{color:var(--accent-soft)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-:lang(zh) body,:lang(zh) h1,:lang(zh) h2,:lang(zh) h3{font-family:"IBM Plex Sans","CJK","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Noto Sans SC",sans-serif}
+:lang(zh) body,:lang(zh) h1,:lang(zh) h2,:lang(zh) h3,:lang(zh) h4{font-family:"IBM Plex Sans","CJK","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Noto Sans SC",sans-serif}
 :lang(zh) .figures strong{font-family:"Space Grotesk","CJK","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
 :lang(zh) .kicker,:lang(zh) .badge,:lang(zh) .date{font-family:"JetBrains Mono","CJK","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",monospace}
 .lang-switch button:lang(zh){font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
@@ -113,7 +115,7 @@ footer a{color:var(--accent-soft)}
   .topbar{margin:0}
   section{padding:16px 0}
   .item,.skill,.quote,.figures li{break-inside:avoid}
-  h2,h3{break-after:avoid}
+  h2,h3,h4{break-after:avoid}
 }
 
 #main:focus{outline:none}
