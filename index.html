@@ -19,11 +19,11 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Fabien Recco", "honorificPrefix": "EUR ING", "url": "https://frecco75.github.io/", "jobTitle": "Staff Engineer, Software Architect", "sameAs": ["https://www.youtube.com/user/fabgratte", "https://www.linkedin.com/in/fabien-recco/", "https://github.com/frecco75"], "knowsAbout": ["Java", "Kotlin", "Spring Boot", "Software architecture", "Microservices", "Software craftsmanship", "AI agents"], "knowsLanguage": ["fr", "en"], "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Université Paris-Saclay"}, {"@type": "CollegeOrUniversity", "name": "ENSIIE"}]}</script>
-<script src="lang.js?v=18"></script>
+<script src="lang.js?v=19"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=18">
+<link rel="stylesheet" href="styles.css?v=19">
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Aller au contenu</a>
@@ -202,46 +202,14 @@
     <div class="item">
       <div class="head"><h3>Principal Engineer - founder</h3><span class="date" data-i18n="pr.date">en cours</span></div>
       <p class="meta"><span class="org">Zeeker</span> · <span data-i18n="pr.meta">Une plateforme logicielle complète et sa première application web métier, développées avec l'IA sur tout le cycle</span></p>
-      <p data-i18n="pr.intro">De l'identité à l'interface, la plateforme couvre le backend, le front, le design system, l'authentification et la chaîne de livraison. L'application métier construite dessus est présentée ici sans son nom.</p>
-      <div class="skills stack">
-      <div class="skill">
-        <h4 data-i18n="pr.archi.t">Architecture modulaire</h4>
-        <p data-i18n="pr.archi">Monolithe modulaire en Kotlin, architecture hexagonale&nbsp;: contextes métier isolés, chacun avec son schéma et son rôle PostgreSQL, couches en modules Maven, domaine sans Spring. Événements avec outbox (Spring Modulith) et API décrites en OpenAPI avant le code.</p>
-      </div>
-      <div class="skill">
-        <h4 data-i18n="pr.boot.t">Socle Spring Boot</h4>
-        <p data-i18n="pr.boot">Plateforme maison sur Spring Boot&nbsp;4 et JDK&nbsp;25&nbsp;: starters, librairies, règles Detekt, génération de code depuis les contrats et archétypes de projet.</p>
-      </div>
-      <div class="skill">
-        <h4 data-i18n="pr.front.t">Front web</h4>
-        <p data-i18n="pr.front">Next.js, React, Tailwind CSS et TypeScript dans un monorepo pnpm / Turborepo. Rendu côté serveur, jetons gardés côté serveur (cookie HttpOnly chiffré), client d'API généré, interface en français et en anglais.</p>
-      </div>
-      <div class="skill">
-        <h4 data-i18n="pr.ds.t">Design system</h4>
-        <p data-i18n="pr.ds">Bibliothèque React et Tailwind (atomic design, primitives Radix) documentée dans Storybook, multi-marques, en thèmes clair et sombre. Une violation d'accessibilité (WCAG&nbsp;2.2 AA) fait échouer les tests.</p>
-      </div>
-      <div class="skill">
-        <h4 data-i18n="pr.iam.t">Identité</h4>
-        <p data-i18n="pr.iam">Keycloak (Quarkus) avec des extensions sur mesure et un thème Keycloakify (React, Tailwind) bâti sur le design system, pour la connexion, le compte et les e-mails. Passkeys, double authentification, connexions sociales, realms as code.</p>
-      </div>
-      <div class="skill">
-        <h4 data-i18n="pr.llm.t">IA dans le produit</h4>
-        <p data-i18n="pr.llm">Modèles de langage intégrés avec Spring AI via une API compatible OpenAI, y compris un modèle exécuté en local, et des jeux d'évaluation pour mesurer la qualité des réponses.</p>
-      </div>
-      <div class="skill">
-        <h4 data-i18n="pr.qa.t">Qualité et livraison</h4>
-        <p data-i18n="pr.qa">Tests unitaires, d'intégration (Testcontainers) et d'architecture (ArchUnit), parcours Playwright avec contrôles d'accessibilité, CI GitHub Actions sur runners auto-hébergés, environnement complet en local avec Docker Compose.</p>
-      </div>
-      <div class="skill">
-        <h4 data-i18n="pr.harness.t">Harness d'agents IA</h4>
-        <ul>
-          <li data-i18n="pr.1">Conception d'un harness d'agents IA&nbsp;: un agent coordinateur orchestre des rôles spécialisés (produit, architecture, développement, qualité, sécurité).</li>
-          <li data-i18n="pr.2">Context engineering et garde-fous&nbsp;: mémoire partagée, skills, ADR, tests et revue indépendante des pull requests.</li>
-          <li data-i18n="pr.3">Amélioration continue&nbsp;: chaque bug laisse un test et une règle, avec des évaluations rejouées à chaque évolution du harness.</li>
-        </ul>
-      </div>
-      </div>
-      <ul class="tags"><li>Kotlin</li><li>JDK 25</li><li>Spring Boot 4</li><li>PostgreSQL</li><li>Next.js</li><li>React</li><li>Tailwind CSS</li><li>Storybook</li><li>Keycloak</li><li>Quarkus</li><li>Keycloakify</li><li>Playwright</li><li>Docker</li><li>Spring AI</li><li>Claude Code</li><li>MCP</li></ul>
+      <ul>
+        <li data-i18n="pr.1">Plateforme maison en Kotlin et Spring Boot&nbsp;4&nbsp;: monolithe modulaire hexagonal, API contract-first et générateurs de code.</li>
+        <li data-i18n="pr.2">Application web Next.js, React et Tailwind, bâtie sur un design system maison documenté dans Storybook.</li>
+        <li data-i18n="pr.3">Authentification avec Keycloak (Quarkus), des extensions sur mesure et un thème Keycloakify.</li>
+        <li data-i18n="pr.4">IA intégrée au produit avec Spring AI, et développement assisté par un harness d'agents (rôles spécialisés, garde-fous, revue indépendante).</li>
+        <li data-i18n="pr.5">Tests d'architecture et parcours Playwright, CI GitHub Actions, environnement local sous Docker Compose.</li>
+      </ul>
+      <ul class="tags"><li>Kotlin</li><li>Spring Boot 4</li><li>PostgreSQL</li><li>Next.js</li><li>React</li><li>Tailwind CSS</li><li>Storybook</li><li>Keycloak</li><li>Playwright</li><li>Claude Code</li></ul>
     </div>
   </div>
 </section>
@@ -311,6 +279,6 @@
   </div>
 </footer>
 
-<script src="i18n.js?v=18"></script>
+<script src="i18n.js?v=19"></script>
 </body>
 </html>
